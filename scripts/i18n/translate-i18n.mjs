@@ -169,7 +169,7 @@ Hard rules:
 - Output ONLY the translation. No explanations, no notes, no extra quotes.
 - Keep proper nouns VERBATIM: "Philo Li", "Dopamind", "PhiloArt", "Medium", "Reflections", "ADHD", "EPUB", "AI", "LLM", "API key", "OpenAI", "Anthropic", "Claude", "Gemini", "GPT", "DeepSeek", "Qwen", "GLM", "Kimi", "Moonshot", "Zhipu".
 - Keep arrows ("←", "→", "⬇") and bullet/middot ("·", "—") in the same position as in the input. The arrow stays even though the word next to it is translated. Example: "← Back" → "← {target-language word for Back}".
-- Keep emails, URLs, and domains as-is (e.g., "philoart.io/philo", "philo.li.official@gmail.com").
+- Keep emails, URLs, and domains as-is (e.g., "curay.org/philo", "philo.li.official@gmail.com").
 - Keep placeholder tokens like "{provider}", "{link}", "{count}", "{nodes}", "{translated}" EXACTLY as written, including the curly braces. Do not translate them.
 - Preserve trailing punctuation (period, exclamation, ellipsis "…", etc.) when present.
 - The user will provide numbered passages. Reply with the SAME numbering, one translation per line, in the same order. Every numbered passage MUST appear in your output, fully translated.

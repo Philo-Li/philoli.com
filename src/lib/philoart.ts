@@ -1,4 +1,4 @@
-const GRAPHQL_ENDPOINT = 'https://api.philoart.io/graphql';
+const GRAPHQL_ENDPOINT = 'https://api.curay.org/graphql';
 const USERNAME = 'philo';
 
 export interface PhiloArtwork {
@@ -126,7 +126,7 @@ export function getUniqueTypes(artworks: PhiloArtwork[]): string[] {
 }
 
 export function getPhiloArtPhotoUrl(photo: Pick<PhiloArtwork, 'id' | 'slug'>): string {
-  const baseUrl = 'https://philoart.io/photo';
+  const baseUrl = 'https://curay.org/photo';
   const { id, slug } = photo;
 
   if (!slug) {

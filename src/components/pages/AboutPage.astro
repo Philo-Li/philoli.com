@@ -43,7 +43,7 @@ const aboutSchema = [
           <span class="about-page__project-name">Dopamind</span>
           <span class="about-page__project-desc">{t('aboutPage.projectDopamindDesc')}</span>
         </a>
-        <a href="https://philoart.io" target="_blank" rel="noopener noreferrer" class="about-page__project">
+        <a href="https://curay.org" target="_blank" rel="noopener noreferrer" class="about-page__project">
           <span class="about-page__project-name">PhiloArt</span>
           <span class="about-page__project-desc">{t('aboutPage.projectPhiloArtDesc')}</span>
         </a>
@@ -66,7 +66,7 @@ const aboutSchema = [
 
     <div class="about-page__section">
       <h2 class="about-page__section-title">{t('aboutPage.sectionArtworks')}</h2>
-      <p class="about-page__text" set:html={t('aboutPage.artworksText').replace('philoart.io/philo', '<a href="https://philoart.io/philo" target="_blank" rel="noopener noreferrer">philoart.io/philo</a>')}></p>
+      <p class="about-page__text" set:html={t('aboutPage.artworksText').replace('curay.org/philo', '<a href="https://curay.org/philo" target="_blank" rel="noopener noreferrer">curay.org/philo</a>')}></p>
       <p class="about-page__text about-page__text--muted" set:html={
         t('aboutPage.artworksContactText')
           .replace(/\bX\b/, '<a href="https://x.com/philo2022" target="_blank" rel="noopener noreferrer">X</a>')
